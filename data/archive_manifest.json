@@ -1,0 +1,47 @@
+{
+  "problem": "PC-001259",
+  "original_compute": "CPU HPC cluster, 4-task array (128 cores/task, OMP_NUM_THREADS=128), 1024 replicas/shard x 10000 trials/mode",
+  "redacted_files": [
+    "original scheduler submission script",
+    "original scheduler stdout/stderr logs",
+    "zero-byte sentinel file"
+  ],
+  "files": {
+    "solve.cpp": {
+      "sha256": "1f11d2209e99e9c015407e8d56ea84a0d8c587a582d12235e26563a666be0be0",
+      "bytes": 6373
+    },
+    "README.md": {
+      "sha256": "35a1f7b82456b6bfa4c4911bd6db4dd5b346481fee869ead4609eb636ce39b31",
+      "bytes": 1067
+    },
+    "problem.json": {
+      "sha256": "15e38159a7aff1504d33a2eebd77ed93e921d5d07d84637da43caf382521bf2b",
+      "bytes": 3097
+    },
+    "results_0.json.gz": {
+      "gz_sha256": "43f1d17d7c04c3703d921572699af13a3822da7c8546d4be2f34fca08cf14bc3",
+      "gz_bytes": 45026,
+      "raw_sha256": "0db3cc697ef5b225244ca47b115d3bd62add253dc06cac62f17e2e8019ad3f04",
+      "raw_bytes": 187340
+    },
+    "results_1.json.gz": {
+      "gz_sha256": "064dea515deb683258d44c3963c2e77c38aaaf0b1dcca2c3ee662933694629af",
+      "gz_bytes": 45090,
+      "raw_sha256": "7e9edb425f7e51395b7ab2403289f2b7e49cde21985927c779bcd9a0a1d66b08",
+      "raw_bytes": 186232
+    },
+    "results_2.json.gz": {
+      "gz_sha256": "503f69197a636bd9350efa7c971ef43c138a29553bb664cbfeb72ee5510bfc7b",
+      "gz_bytes": 45029,
+      "raw_sha256": "127b10c5d2bc0b104abcba003d361470c258e45ddec307bc01ee7b261a8be512",
+      "raw_bytes": 187142
+    },
+    "results_3.json.gz": {
+      "gz_sha256": "942a1014369958b1bc869d4396caba84e6ef8ef1afbfb658624bbd96c6c05ffd",
+      "gz_bytes": 45130,
+      "raw_sha256": "779360d2e30cb9e4d11b7fa74073758d468a1440932e184a81b747a5f04b8c9f",
+      "raw_bytes": 184994
+    }
+  }
+}

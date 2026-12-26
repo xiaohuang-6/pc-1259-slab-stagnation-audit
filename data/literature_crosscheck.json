@@ -1,0 +1,78 @@
+{
+  "agrusta_2018": {
+    "citation": "Agrusta, van Hunen & Goes, Nat. Commun. 9, 2708 (2018), doi:10.1038/s41467-018-05194-5 (PMC6045636 fullTextXML inspected directly)",
+    "P_exact_table": [
+      {
+        "gamma_MPa_K": "-0.5",
+        "P_exact": "-0.01821971519",
+        "P_diff_dT0_vs_dT200": "3.835e-93",
+        "P_60wt_ol": "-0.01093182911"
+      },
+      {
+        "gamma_MPa_K": "-1",
+        "P_exact": "-0.03643943038",
+        "P_diff_dT0_vs_dT200": "7.670e-93",
+        "P_60wt_ol": "-0.02186365823"
+      },
+      {
+        "gamma_MPa_K": "-2",
+        "P_exact": "-0.07287886076",
+        "P_diff_dT0_vs_dT200": "1.534e-92",
+        "P_60wt_ol": "-0.04372731645"
+      },
+      {
+        "gamma_MPa_K": "-3",
+        "P_exact": "-0.1093182911",
+        "P_diff_dT0_vs_dT200": "1.534e-92",
+        "P_60wt_ol": "-0.06559097468"
+      }
+    ],
+    "paper_reported_P": {
+      "gamma_-1": "-0.036",
+      "gamma_-3": "-0.109"
+    },
+    "P_temp_independence_identity": "P = gamma * delta_rho / (alpha_0 * rho_0^2 * g * H)",
+    "Ra_UM_avg_0C": "1.7027e+08",
+    "Ra_UM_avg_200C": "3.4168e+09",
+    "Ra_ratio_200C_over_0C": 20.0669,
+    "um_visc_drop_factor_0_to_200C": 17.3913,
+    "lm_visc_drop_factor_0_to_200C": 6.5217,
+    "lm_over_um_avg_ratio_0C": 150.0,
+    "lm_over_um_avg_ratio_200C": 400.0,
+    "visc_jump_growth_ratio_avg": 2.6667,
+    "upstream_eq_and_table_catches": [
+      "Eq. (2) harmonic phase function Gamma_i = 0.5[1 + sin((z - z_i - gamma_i(T - T_i))/d_i)] omits the 1/(rho_0*g) conversion from pressure slope (MPa/K) to depth deflection (m/K) and omits the pi/2 scaling / piecewise clamping to [0, 1] outside [-d_i, d_i].",
+      "Results text gives gamma_{rg-pv+mw} in [-3, -1] MPa/K and gamma_{ol-wd} in [3, 5] MPa/K, whereas Table 1 lists (-0.5 to -3) and (2.5 to 5) MPa/K.",
+      "Results text states the 670 km viscosity jump grows from 10 (present) to 40 (+200 K), whereas Table 1 lists pre-exponential Delta_mu_{lower/upper} = 10 and Methods end reports average UM/LM viscosities whose ratio grows from 150x (3e22/2e20) to 400x (4.6e21/1.15e19), a 2.67x growth.",
+      "Eqs. (5)-(6) use subscript rw-pr+mw (typo for rg-pv+mw / rg-bm+mw), and Ref. 64 prints 'Scence.' instead of 'Science.'.",
+      "Active upwellings are omitted (cited as ~10-20% of present-day mantle heat transport), and Eq. (5) cancels (Delta T + Delta T_pot) identically so P is strictly independent of mantle potential temperature."
+    ],
+    "weak_slab_cutoffs_Pa_s": [
+      "1e23",
+      "5e22",
+      "1e22"
+    ],
+    "upwelling_heat_flux_fraction_present": "10-20%"
+  },
+  "goes_2017": {
+    "citation": "Goes, Agrusta, van Hunen & Garel, Geosphere 13(3), 644-664 (2017), doi:10.1130/GES01476.1 (PDF inspected directly)",
+    "lm_um_viscosity_jump_range": "20-50x",
+    "postspinel_clapeyron_slope_MPa_K": "-0.5 to -2.0",
+    "effective_yield_stress_MPa": "100-300",
+    "observed_max_stagnation_Myr": 60,
+    "modeled_destabilization_Myr": "100-300",
+    "stagnant_flat_length_km": "500-2000",
+    "key_open_re_evaluation": "Summary item 8 explicitly notes that hotter plates would be younger and thinner and less able to drive trench retreat, so mixing across an endothermic phase boundary in a hotter early Earth needed re-evaluation."
+  },
+  "li_2025": {
+    "citation": "Li, Dannberg, Gassmoeller, Lithgow-Bertelloni & Stixrude, Geochem. Geophys. Geosyst. 26(2), e2024GC011600 (2025), doi:10.1029/2024GC011600 (verified via Crossref & OpenAlex metadata/abstract; OceanRep PDF timed out and ESS Open Archive returned Cloudflare challenge so full text was not opened)",
+    "key_mechanism": "Wadsleyite to garnet (majorite) + ferropericlase endothermic phase transition (450-590 km depth, 2000-2500 K) causes plume layering and long-lasting temperature elevation at 500-650 km depth when potential temperature T_pot > 1800 K.",
+    "relevance_to_pc1259": "Demonstrates why upwelling exchange cannot be treated as a barrier-free speed*max(0, exp(0.3G)-0.65s) proxy in a hotter early Earth, directly reinforcing the problem statement's distinction between slab penetration and overall exchange."
+  },
+  "partial_result_gaps": [
+    "No 2D/3D compressible thermo-mechanical Stokes + specific-entropy solver with HeFESTo mineral thermodynamics.",
+    "No wadsleyite -> majorite + ferropericlase endothermic barrier (450-590 km) affecting hot plumes at T_pot > 1800 K.",
+    "No Clapeyron-slope sign reversal of post-spinel transition above ~2000 C (Faccenda & Dal Zilio 2017, cited by Agrusta et al. 2018).",
+    "No global mass conservation / return-flow coupling, plate-bending yield stress, metastable olivine/pyroxene kinetics, or seismic/geochemical observational likelihood."
+  ]
+}

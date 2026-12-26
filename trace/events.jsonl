@@ -1,0 +1,8 @@
+{"step": 1, "phase": "intake", "action": "check_existing_issues", "target": "OpenRSI-Foundation/physics-commons", "outcome": "zero_prior_PC-1259_submissions"}
+{"step": 2, "phase": "intake", "action": "fetch_primary_sources", "targets": ["PC-001259", "doi:10.1130/GES01476.1", "PMC6045636", "doi:10.1029/2024GC011600"], "outcome": "goes_pdf_ok;agrusta_xml_ok;li_crossref_openalex_ok_oceanrep_timeout_ess_cloudflare_stop"}
+{"step": 3, "phase": "archive", "action": "lossless_gzip_and_sha256_manifest", "rows": 4096, "outcome": "7_files_verified_scheduler_logs_omitted"}
+{"step": 4, "phase": "repair", "action": "write_portable_cpp17_solve_fixed", "flags": "-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror", "outcome": "zero_warnings_serial_and_openmp"}
+{"step": 5, "phase": "compute", "action": "full_archive_replay_and_crn_fdt_runs", "rows": 4096, "exact_stuck_match": 4096, "crn_desync": 4096, "fixedD_median_vrf": 10.1366, "emp_vrf": 22.5485, "sig_flips_fixedD_vs_fdt": 136, "outcome": "ok_243s_plus_176s"}
+{"step": 6, "phase": "certify", "action": "arb_90dps_theorems_1_2_3_and_2d_bk_pde", "thm1_max_quad_diff": "1.709e-90", "thm2_max_dU_diff": "1.105e-89", "thm3_I0_diff": "4.860e-90", "witnesses": 4, "outcome": "ok_caught_T4_vs_T40_kramers_and_man_exp"}
+{"step": 7, "phase": "audit", "action": "thm4_agrusta_goes_li_crosscheck", "P_m1": "-0.03643943038", "P_m3": "-0.1093182911", "visc_jump_growth": 2.6667, "catches": 5, "outcome": "ok"}
+{"step": 8, "phase": "verify", "action": "verify_x2_tamper_leak_clone", "tamper_suite": 15, "first_run_x2_identical": true, "first_run_tamper": "14/14_tightened_to_15/15_exact_msg", "outcome": "verified_via_clean_clone"}

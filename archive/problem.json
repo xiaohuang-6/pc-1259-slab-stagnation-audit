@@ -1,0 +1,60 @@
+{
+  "id": "PC-001259",
+  "no": 1259,
+  "title": "Slab stagnation and exchange across the transition zone in a hotter early Earth",
+  "summary": "How did a hotter early mantle change how often sinking plates stalled above the transition zone and how much material crossed it?",
+  "statement": "The early mantle was hotter than today's. All else equal, hotter and less viscous mantle flows more vigorously, and convection models with an endothermic mineral transition near 660 km have associated that regime with stronger separation of upper- and lower-mantle flow. In models with plates, warmer oceanic slabs can be thinner and weaker and cause less trench retreat, which changes their ability to flatten above the transition. During times when the hotter Earth had subduction, how did these effects change the incidence of slab stagnation and the exchange of material across the transition zone compared with the present? The comparison should distinguish slab penetration from the overall exchange, which also includes upwelling.",
+  "field": "interdisciplinary",
+  "sub": "geophysics",
+  "also": [
+    "fluid_dynamics"
+  ],
+  "tags": [
+    "early Earth",
+    "mantle convection",
+    "mantle mixing",
+    "slab stagnation",
+    "phase transitions",
+    "trench retreat"
+  ],
+  "type": "computational_prediction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2017,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-11-30",
+  "sources": [
+    {
+      "venue": "Geosphere",
+      "year": 2017,
+      "url": "https://earthjay.com/earthquakes/20180402_bolivia/goes_etal_2017_subduction_transition_review.pdf",
+      "role": "posed"
+    },
+    {
+      "venue": "Nature Communications",
+      "year": 2018,
+      "url": "https://www.nature.com/articles/s41467-018-05194-5.pdf?error=cookies_not_supported&code=5a4d03e7-5ef3-44f5-bc27-b13340437067",
+      "role": "progress"
+    },
+    {
+      "venue": "Geochemistry, Geophysics, Geosystems",
+      "year": 2025,
+      "url": "https://oceanrep.geomar.de/id/eprint/61642/1/Geochem%20Geophys%20Geosyst%20-%202025%20-%20Li%20-%20How%20Phase%20Transitions%20Impact%20Changes%20in%20Mantle%20Convection%20Style%20Throughout%20Earth%20s.pdf",
+      "role": "restated as open"
+    }
+  ],
+  "verification": "expert",
+  "still_open": "During times when the hotter Earth had subduction, how did these effects change the incidence of slab stagnation and the exchange of material across the transition zone compared with the present?",
+  "still_open_source": {
+    "url": "https://oceanrep.geomar.de/61642/1/Geochem%20Geophys%20Geosyst%20-%202025%20-%20Li%20-%20How%20Phase%20Transitions%20Impact%20Changes%20in%20Mantle%20Convection%20Style%20Throughout%20Earth%20s.pdf",
+    "locator": "Sec. 1 (Introduction), article pp. 1-2"
+  },
+  "settled": [
+    {
+      "text": "Tests the suggested mobile-trench mechanism and finds easier penetration in the hotter plate-like simulations. Its very weak slabs can stagnate.",
+      "url": "https://www.nature.com/articles/s41467-018-05194-5.pdf",
+      "locator": ""
+    }
+  ]
+}
